@@ -1,3 +1,18 @@
-streamlit
-groq
-python-dotenv
+# Install everything:  python -m pip install -r requirements.txt
+
+# --- Core: Streamlit apps + Groq API (all apps) ---
+streamlit>=1.67.0
+groq>=1.7.0
+python-dotenv>=1.2.4
+pydantic>=2.14.4          # coding_assistant.py (structured review output)
+
+# --- Data & charts (gen_ai_groq.py, 6.Dec.py) ---
+pandas>=3.1.1
+plotly>=7.2.0
+
+# --- Hugging Face summarizer + semantic search (gen_ai_groq.py, 6.Dec.py) ---
+torch>=2.15.0
+transformers>=5.26.0
+sentence-transformers>=6.3.0
+scikit-learn>=1.9.1
+
